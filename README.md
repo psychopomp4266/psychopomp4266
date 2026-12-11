@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/psychopomp4266/kshitij-kanade-portfolio/main/assets/Kshitij_Pic.jpg" width="160" alt="Kshitij Kanade" style="border-radius:50%">
-
 # Kshitij Kanade
 
 **M.S. Electrical & Computer Engineering (Computer Engineering) · UC San Diego**
@@ -18,7 +16,7 @@ Building across hardware and software: embedded and real-time systems, parallel 
 
 ### 👋 About me
 
-Graduate student at UC San Diego (expected June 2028) with a background spanning industry-style research, personal projects and technical leadership, from embedded systems, cybersecurity and robotics to computational engineering, ML and system automation.
+Graduate student at UC San Diego (expected December 2027 · available for full-time roles from January 2028) with a background spanning industry-style research, personal projects and technical leadership, from embedded systems, cybersecurity and robotics to computational engineering, ML and system automation.
 
 - 👀 **Interests:** hardware–software co-design and verification, computer architecture, VLSI, parallel computing, embedded systems, ML acceleration
 - 🌱 **Currently:** M.S. ECE at UCSD, plus a parallel-computing project on the side
