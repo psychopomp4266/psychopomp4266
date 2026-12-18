@@ -4,7 +4,7 @@
 
 **M.S. Electrical & Computer Engineering (Computer Engineering) · UC San Diego**
 
-Digital hardware and ML acceleration: RTL and FPGA design, ASIC synthesis, and GPU kernel performance.
+Digital hardware and ML acceleration: RTL design, FPGA implementation and PPA analysis, ASIC synthesis, and GPU kernel performance.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-e68b4c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://psychopomp4266.github.io/kshitij-kanade-portfolio/)
 [![Resume](https://img.shields.io/badge/Resume-PDF-0d1312?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://psychopomp4266.github.io/kshitij-kanade-portfolio/resumes/Kshitij_Kanade_Master.pdf)
