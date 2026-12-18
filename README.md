@@ -16,7 +16,7 @@ Digital hardware and ML acceleration: RTL design, FPGA implementation and PPA an
 
 ### 👋 About me
 
-Graduate student at UC San Diego (expected December 2027 · available for full-time roles from January 2028) focused on digital hardware and machine-learning acceleration. Looking for a **Summer 2027 internship** in hardware design, verification or ML acceleration.
+Graduate student at UC San Diego (expected December 2027 · available for full-time roles from January 2028) focused on digital hardware and machine-learning acceleration. Looking for a **Summer 2027 internship** in hardware-software co-design, hardware implementation and verification, or ML acceleration.
 
 - 👀 **Interests:** digital design and verification, ML accelerators, computer architecture, VLSI, FPGA, GPU performance
 - 🌱 **Currently:** M.S. ECE (Computer Engineering) at UCSD
